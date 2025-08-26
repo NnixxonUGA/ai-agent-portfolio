@@ -1,2 +1,2 @@
 # ai-agent-portfolio
-MindStudio Ai Agent Portfolio for Nixxon Idaewor
+MindStudio AI Agent Portfolio for Nixxon Idaewor
